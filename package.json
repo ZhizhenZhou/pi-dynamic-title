@@ -1,0 +1,28 @@
+{
+  "name": "pi-dynamic-title",
+  "version": "0.1.0",
+  "description": "Automatic dynamic session titles for the Pi coding agent, using a decision model to detect topic changes",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "session-title",
+    "auto-title"
+  ],
+  "license": "MIT",
+  "author": "Zhizhen Zhou",
+  "type": "module",
+  "files": [
+    "extensions",
+    "auto-title.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/auto-title.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
