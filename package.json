@@ -1,6 +1,6 @@
 {
   "name": "pi-dynamic-title",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Automatic dynamic session titles for the Pi coding agent, using a decision model to detect topic changes",
   "keywords": [
     "pi-package",

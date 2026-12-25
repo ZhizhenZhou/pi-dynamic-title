@@ -280,7 +280,7 @@ async function classifyDrift(ctx: any, sessionName: string, signal: AbortSignal)
 				questions: {
 					q: {
 						type: "bool",
-						question:
+						instructions:
 							"A coding-agent session is named after the task it started with. Judge whether the recent work has moved on to a different task than the one the session name describes.",
 						criteria: {
 							true: "The recent prompts are about a different task than the session name describes.",
