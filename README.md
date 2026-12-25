@@ -17,6 +17,12 @@ From npm:
 pi install npm:pi-dynamic-title
 ```
 
+From git:
+
+```bash
+pi install git:github.com/ZhizhenZhou/pi-dynamic-title
+```
+
 Run `/reload` after installing (or restart pi).
 
 ## Model configuration (optional)
